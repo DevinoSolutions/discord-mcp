@@ -50,5 +50,8 @@
     "access": "public",
     "provenance": true,
     "registry": "https://registry.npmjs.org/"
+  },
+  "overrides": {
+    "cross-spawn": ">=7.1.1 <8.0.0"
   }
 }
